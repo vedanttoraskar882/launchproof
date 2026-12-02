@@ -47,6 +47,7 @@ function setupApiAndRoutingMiddleware(server) {
     if (url === '/services') req.url = '/services/index.html';
     if (url === '/about-us') req.url = '/about-us/index.html';
     if (url === '/contact-us') req.url = '/contact-us/index.html';
+    if (url === '/privacy-policy') req.url = '/privacy-policy/index.html';
 
     next();
   });
@@ -68,7 +69,8 @@ export default defineConfig({
         services: resolve(rootDir, 'services/index.html'),
         service: resolve(rootDir, 'service/index.html'),
         aboutUs: resolve(rootDir, 'about-us/index.html'),
-        contactUs: resolve(rootDir, 'contact-us/index.html')
+        contactUs: resolve(rootDir, 'contact-us/index.html'),
+        privacyPolicy: resolve(rootDir, 'privacy-policy/index.html')
       }
     }
   },

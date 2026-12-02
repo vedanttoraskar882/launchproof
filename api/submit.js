@@ -112,13 +112,13 @@ export async function processSubmission(payload, clientIp = '127.0.0.1') {
     }
 
     replyToEmail = emailAddress;
-    subject = 'LaunchProof — Early Access Registration';
+    subject = 'LaunchProof — Pilot Expression of Interest';
 
     plainTextBody = [
-      'LAUNCHPROOF — EARLY ACCESS REGISTRATION',
-      '======================================',
+      'LAUNCHPROOF — PILOT EXPRESSION OF INTEREST',
+      '==========================================',
       '',
-      `Submission Type: Early Access Registration`,
+      `Submission Type: Pilot Expression of Interest`,
       `Submission Date/Time: ${serverTimestamp}`,
       '',
       `Full Name: ${fullName}`,
@@ -132,8 +132,8 @@ export async function processSubmission(payload, clientIp = '127.0.0.1') {
 
     htmlBody = `
       <div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 24px; border: 1px solid #e2e8f0; border-radius: 8px;">
-        <h2 style="color: #0f172a; margin-top: 0; border-bottom: 2px solid #4f46e5; padding-bottom: 12px;">LaunchProof — Early Access Registration</h2>
-        <p style="color: #475569; font-size: 14px;">A new early-access registration was submitted on LaunchProof.</p>
+        <h2 style="color: #0f172a; margin-top: 0; border-bottom: 2px solid #4f46e5; padding-bottom: 12px;">LaunchProof — Pilot Expression of Interest</h2>
+        <p style="color: #475569; font-size: 14px;">A new pilot expression of interest was submitted on LaunchProof.</p>
         
         <table style="width: 100%; border-collapse: collapse; margin: 20px 0;">
           <tr style="border-bottom: 1px solid #f1f5f9;">

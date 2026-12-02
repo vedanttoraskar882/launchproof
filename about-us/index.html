@@ -38,22 +38,6 @@
           <a href="/contact-us#early-access" class="btn btn-primary">Join Early Access</a>
         </div>
       </nav>
-
-      <!-- Mobile Menu Toggle Button -->
-      <button 
-        type="button" 
-        id="mobile-menu-toggle" 
-        class="mobile-menu-toggle" 
-        aria-expanded="false" 
-        aria-controls="primary-navigation" 
-        aria-label="Toggle navigation menu"
-      >
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <line x1="3" y1="12" x2="21" y2="12"></line>
-          <line x1="3" y1="6" x2="21" y2="6"></line>
-          <line x1="3" y1="18" x2="21" y2="18"></line>
-        </svg>
-      </button>
     </div>
   </header>
 
@@ -92,10 +76,7 @@
           </blockquote>
         </div>
 
-        <div class="about-grid">
-          
-          <!-- Main Content Column -->
-          <div class="about-main" data-reveal>
+        <div class="about-main" data-reveal>
             
             <div class="about-problem-block">
               <h2 class="about-block-title">The Commercial Problem</h2>
@@ -249,30 +230,38 @@
 
           </div>
 
-          <!-- Founder Biography Sidebar Column -->
-          <aside class="about-sidebar" data-reveal>
-            <div class="founder-card">
-              <div class="founder-header">
-                <div class="founder-avatar" aria-hidden="true">
-                  <span>SS</span>
-                </div>
-                <div class="founder-titles">
-                  <h3 class="founder-name">Sharique Shahid</h3>
-                  <span class="founder-role">Founder and Managing Director</span>
-                </div>
+        <!-- Meet Our Founder Section -->
+        <section class="founder-showcase" aria-labelledby="founder-heading" data-reveal>
+          <h2 id="founder-heading" class="founder-showcase-heading">Meet Our Founder</h2>
+          <div class="founder-showcase-grid">
+            <div class="founder-portrait-frame">
+              <img 
+                src="/images/sharique-shahid.jpg" 
+                alt="Sharique Shahid, Founder &amp; Managing Director of LaunchProof" 
+                width="1020" 
+                height="1024" 
+                class="founder-portrait-img"
+              >
+            </div>
+            <div class="founder-bio-content">
+              <div class="founder-identity-row">
+                <h3 class="founder-name">Sharique Shahid</h3>
+                <span class="founder-role">Founder &amp; Managing Director</span>
               </div>
-
-              <p class="founder-bio">
-                Sharique holds an MBA in Marketing, a B.Com in Commerce and an MSc in International Business from the University of Stirling. His background includes two years and three months in manufacturing-sector marketing and research into online grocery purchasing behaviour. He leads product direction, the evidence standard, customer discovery, partnerships and go-to-market work.
-              </p>
-              
-              <div class="founder-pillars">
-                <strong>Executive Mandate:</strong> Evidence standard governance &bull; Supplier viability &bull; Capital preservation before inventory commitment.
+              <div class="founder-bio-paragraphs">
+                <p>
+                  With an MSc in International Business Management from the University of Stirling and practical experience in e-commerce, I understand the challenges entrepreneurs face when launching new products.
+                </p>
+                <p>
+                  While developing my UK-based women’s wellness brand, HerSync, I identified a critical problem: entrepreneurs often invest significant capital without sufficient evidence of customer demand.
+                </p>
+                <p>
+                  This inspired me to develop LaunchProof, an e-commerce product validation platform designed to help entrepreneurs validate demand, reduce financial risks and launch products with greater confidence.
+                </p>
               </div>
             </div>
-          </aside>
-
-        </div>
+          </div>
+        </section>
 
       </div>
     </section>
@@ -287,7 +276,7 @@
             <span class="section-eyebrow">Get Started</span>
             <h2 id="cta-heading" class="cta-title">Ready to validate your product idea?</h2>
             <p class="cta-desc">
-              LaunchProof is currently in development. Join early access to register your interest and receive development and pilot updates.
+              LaunchProof is currently in development and accepting expressions of interest for its upcoming pilot programme.
             </p>
             <div class="cta-actions">
               <a href="/contact-us#early-access" class="btn btn-primary">
@@ -340,6 +329,12 @@
 
       <div class="footer-bottom">
         <p class="footer-founder">Founded by Sharique Shahid</p>
+        <div class="footer-bottom-links">
+          <a href="https://www.linkedin.com/in/sharique-shahid-6bab2744a?utm_source=share_via&utm_content=profile&utm_medium=member_ios" target="_blank" rel="noopener noreferrer" class="footer-bottom-link" aria-label="Sharique Shahid on LinkedIn">
+            <span>LinkedIn</span>
+          </a>
+          <a href="/privacy-policy" class="footer-bottom-link">Privacy Policy</a>
+        </div>
         <p class="footer-copy">&copy; 2026 LaunchProof. All rights reserved.</p>
       </div>
     </div>

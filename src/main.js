@@ -163,7 +163,7 @@ export function initApp() {
         earlyAccessForm.reset();
         if (earlyAccessStatus) {
           earlyAccessStatus.className = "form-status form-status--success";
-          earlyAccessStatus.textContent = "Thank you. Your early-access registration has been received.";
+          earlyAccessStatus.textContent = "Thank you for registering your interest in LaunchProof’s upcoming pilot programme.";
         }
       } catch (err) {
         if (earlyAccessStatus) {
